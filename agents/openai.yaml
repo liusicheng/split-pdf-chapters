@@ -1,0 +1,4 @@
+interface:
+  display_name: "Split PDF Chapters"
+  short_description: "Split PDF textbooks into chapter Markdown with local extraction."
+  default_prompt: "Use $split-pdf-chapters to split this PDF into chapter-level Markdown with preserved images, tables, and extraction warnings."
